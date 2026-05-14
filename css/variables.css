@@ -1,0 +1,22 @@
+:root {
+  /* colors */
+  --color-bg: #fff;
+  --color-text: #000;
+  --color-accent: #007bff;
+  
+  /* fonts */
+  --font-main: "Helvetica", sans-serif;
+
+  /* sizes */
+  --container-width: 1200px;
+  --container-padding: 20px
+
+  /* radius */
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 32px;
+
+  /* animations */
+  --transition: 0.3s ease
+  
+}
